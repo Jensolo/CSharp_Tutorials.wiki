@@ -6,13 +6,13 @@
 
 Eine Methode, die asynchron ausgeführt werden soll, muss auf die folgende Art definiert werden:
 
-        public async void Start()
+    public async void Start()
+    {
+        await Task.Run(() =>
         {
-            await Task.Run(() =>
-            {
-            ...
-            });
-        }
+        ...
+        });
+    }
 
 Diese Methode wird dann bei einem gewöhnlichen Aufruf bereits asynchron ausgeführt:
 
