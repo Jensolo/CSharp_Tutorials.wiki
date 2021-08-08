@@ -13,9 +13,9 @@ Im Code-Behind muss die Aktion dann in der Klasse des auszuführenden Windows de
         public void OnClick(object sender, RoutedEventArgs e)
         {
             MessageBox.Show("Pling!");
-        }
+        }`
      
-        public MainWindow()
+`        public MainWindow()
         {
             InitializeComponent();
         }
