@@ -28,13 +28,13 @@ Eine passende Klasse könnte dann so aussehen:
 Implementierung in MainWindow
 
     public partial class MainWindow : Window`
-         {
-             ViewModel viewModel = new ViewModel();
+    {
+        ViewModel viewModel = new ViewModel();
     
-            public MainWindow()
-            {
-                InitializeComponent();
-                DataContext = viewModel;
-                viewModel.Start();
-            }
-         }
+        public MainWindow()
+        {
+            InitializeComponent();
+            DataContext = viewModel;
+            viewModel.Start();
+        }
+    }
