@@ -8,15 +8,15 @@ Mögliche Click modes sind **Press**, **Hover **und **Release**.
 
 Im Code-Behind muss die Aktion dann in der Klasse des auszuführenden Windows deklariert werden:
 
-`   public partial class MainWindow : Window
+   public partial class MainWindow : Window
     {
         public void OnClick(object sender, RoutedEventArgs e)
         {
             MessageBox.Show("Pling!");
-        }'
+        }
      
 `        public MainWindow()
         {
             InitializeComponent();
         }
-    }'
+    }
