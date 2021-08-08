@@ -23,6 +23,7 @@ Eine passende Klasse könnte dann so aussehen:
         {
             txtContent = "Hello World!";
         }
+    }
 
 Implementierung in MainWindow
 
