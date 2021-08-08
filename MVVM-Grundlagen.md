@@ -25,7 +25,6 @@ Implementierung in MainWindow
 `    public partial class MainWindow : Window
     {
         ViewModel viewModel = new ViewModel();
-
         public MainWindow()
         {
             InitializeComponent();
