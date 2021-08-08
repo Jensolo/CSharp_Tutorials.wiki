@@ -22,7 +22,7 @@ Eine passende Klasse könnte dann so aussehen:
 
 Implementierung in MainWindow
 
-`        public partial class MainWindow : Window`
+    `public partial class MainWindow : Window`
          {
              ViewModel viewModel = new ViewModel();
     
@@ -33,4 +33,4 @@ Implementierung in MainWindow
                 viewModel.Start();
             }
          }
-`
+    `
