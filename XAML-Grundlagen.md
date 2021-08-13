@@ -1,4 +1,4 @@
-<Window.Ressources>
+# <Window.Ressources>
 
 Kann genutzt werden, um ähnlich CSS Stylesheets verschiedenen Elementen bestimmte Styles zuzuweisen.
 
