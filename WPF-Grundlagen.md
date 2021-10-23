@@ -19,3 +19,11 @@ Im Code-Behind muss die Aktion dann in der Klasse des auszuführenden Windows de
             InitializeComponent();
         }
     }
+
+#Window öffnen
+
+to be filled
+
+#Page einbinden
+
+to be filled
