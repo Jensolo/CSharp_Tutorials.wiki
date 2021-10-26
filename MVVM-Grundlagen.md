@@ -2,7 +2,7 @@
 
     using System.ComponentModel;
 
-# Databinding
+# Databinding von Properties
 
 Sämtliche Properties eines Controls können per Databinding an einen Code-Behind gebunden werden. Dazu muss der Wert dieses Control-Properties z.B. wie folgt angegeben werden:
 
