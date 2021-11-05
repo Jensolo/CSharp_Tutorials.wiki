@@ -32,15 +32,16 @@ Diese Methode wird dann bei einem gewöhnlichen Aufruf bereits asynchron ausgef�
 Bei Verwendung des Befehls System.Threading.Thread.Sleep(1000); würde zwar eine Wartezeit ausgeführt, allerdings kommt es während dieser Zeit zu keinem UI Update, da diese Funktion das UI blockiert. Um dies zu umgehen, wird die Methode, welche die Warte-Anweisung beinhaltet asynchron ausgeführt und dann ein await Task.Delay(1000); verwendet.
 
 Beispiel:
-        public async void Work()
-        {          
-            Progress = 0;
-            await Task.Delay(1000);
-            Progress = 25;
-            await Task.Delay(1000);
-            Progress = 50;
-            await Task.Delay(1000);
-            Progress = 75;
-            await Task.Delay(1000);
-            Progress = 100;
-        }
+
+    public async void Work()
+    {          
+        Progress = 0;
+        await Task.Delay(1000);
+        Progress = 25;
+        await Task.Delay(1000);
+        Progress = 50;
+        await Task.Delay(1000);
+        Progress = 75;
+        await Task.Delay(1000);
+        Progress = 100;
+    }
