@@ -15,3 +15,5 @@
 [MSDN - .NET documentation](https://docs.microsoft.com/de-de/dotnet/fundamentals/)
 
 [YouTube - .NET Videochannel](https://www.youtube.com/channel/UCvtT19MZW8dq5Wwfu6B0oxw)
+
+[Microsoft.MVVM.Toolkit Referenz](https://docs.microsoft.com/de-de/windows/communitytoolkit/mvvm/introduction)
